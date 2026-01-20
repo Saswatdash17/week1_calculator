@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.calculator {
+    background: #fff;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 340px;
+}
+
+.display {
+    background: #2d3748;
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    min-height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.previous-operand {
+    font-size: 18px;
+    color: #a0aec0;
+    margin-bottom: 5px;
+}
+
+.current-operand {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 600;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.number {
+    background: #f7fafc;
+    color: #2d3748;
+}
+
+.number:hover {
+    background: #edf2f7;
+}
+
+.operator {
+    background: #667eea;
+    color: white;
+}
+
+.operator:hover {
+    background: #5a67d8;
+}
+
+.clear {
+    background: #fc8181;
+    color: white;
+    grid-column: span 2;
+}
+
+.clear:hover {
+    background: #f56565;
+}
+
+.delete {
+    background: #ed8936;
+    color: white;
+}
+
+.delete:hover {
+    background: #dd6b20;
+}
+
+.equals {
+    background: #48bb78;
+    color: white;
+    grid-column: span 2;
+}
+
+.equals:hover {
+    background: #38a169;
+}
+
+.error {
+    color: #fc8181;
+    font-size: 18px;
+}
